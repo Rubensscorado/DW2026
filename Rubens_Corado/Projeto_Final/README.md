@@ -5,11 +5,10 @@ O cliente escolhe um prato no cardápio, personaliza o pedido (preparo, acompanh
 
 | | Link |
 |---|---|
-| 🌐 Site publicado | **https://COLOQUE-AQUI.vercel.app** |
-| 🔌 API (json-server) | **https://COLOQUE-AQUI-api.vercel.app/menu** |
-| ⚙️ Backend próprio (desafio) | **https://COLOQUE-AQUI-backend.vercel.app/menu** |
+| 🌐 Site publicado | **https://sakura-sushi-phi.vercel.app** |
+| 🔌 API (json-server) | **https://sakura-sushi-api.vercel.app/menu** |
+| ⚙️ Backend próprio (desafio) | roda localmente com `npm start` (pasta `backend`) |
 
-> Troque os links acima depois de publicar (passo a passo no fim deste arquivo).
 
 ---
 
@@ -170,7 +169,6 @@ npm test              # roda os testes da API
    - `VUE_APP_API_BASE_URL` = URL da API do passo 2, **sem barra no final**.
    (Ou edite o arquivo `sakura-sushi/.env.production`.)
 4. **Backend próprio (opcional):** crie um terceiro projeto com **Root Directory** `Rubens_Corado/Projeto_Final/backend` e use a URL dele no `VUE_APP_API_BASE_URL`. No Vercel os dados ficam em `/tmp`, que também é temporário. Para guardar os pedidos de forma permanente, publique o backend num serviço com disco (ex.: Render com *persistent disk*) ou troque o `repositorio.js` por um banco de dados.
-5. Volte aqui e **atualize os links da tabela no topo**.
 
 ---
 
