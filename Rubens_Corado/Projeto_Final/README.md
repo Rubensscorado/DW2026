@@ -16,7 +16,7 @@ O cliente escolhe um prato no cardápio, personaliza o pedido (preparo, acompanh
 ## Estrutura do repositório
 
 ```
-Rubens Corado/Projeto Final/
+Rubens_Corado/Projeto_Final/
 ├── sakura-sushi/  → site em Vue 3 (Vue CLI), antiga pasta tburguer
 │   ├── banco_mock/db.json   → banco do json-server para rodar localmente
 │   ├── public/img/          → logo, banner e ilustrações dos pratos (SVG)
@@ -141,7 +141,7 @@ Requisito: Node.js 18 ou superior.
 
 ```bash
 # 1) Front-end
-cd "Rubens Corado/Projeto Final/sakura-sushi"
+cd "Rubens_Corado/Projeto_Final/sakura-sushi"
 npm install
 npm run bancojson     # terminal 1: json-server em http://localhost:3000
 npm run serve         # terminal 2: site em http://localhost:8080
@@ -150,7 +150,7 @@ npm run serve         # terminal 2: site em http://localhost:8080
 Para usar o **backend próprio** no lugar do json-server (também na porta 3000):
 
 ```bash
-cd "Rubens Corado/Projeto Final/backend"
+cd "Rubens_Corado/Projeto_Final/backend"
 npm install
 npm start             # ou: npm run dev (reinicia ao salvar)
 npm test              # roda os testes da API
@@ -161,13 +161,15 @@ npm test              # roda os testes da API
 ## Passo a passo da publicação no Vercel
 
 > Siga também o guia do slide de entrega. O resumo abaixo mostra o que configurar em cada projeto.
+>
+> As pastas usam `_` em vez de espaço (`Rubens_Corado/Projeto_Final`) porque o Vercel recusa funções serverless com espaço no caminho.
 
-1. O código já está no repositório `Rubensscorado/DW2026`, dentro de `Rubens Corado/Projeto Final/` (os `.gitignore` ignoram `node_modules`).
-2. **API (json-server):** no Vercel, *Add New → Project*, escolha o repositório e em **Root Directory** selecione `Rubens Corado/Projeto Final/api-mock`. Clique em *Deploy*. Teste abrindo `https://SEU-PROJETO.vercel.app/menu`.
-3. **Front-end:** crie outro projeto no Vercel com o mesmo repositório e **Root Directory** `Rubens Corado/Projeto Final/sakura-sushi`. O Vercel detecta o Vue CLI (build `npm run build`, saída `dist`). Antes do deploy, em **Environment Variables**, cadastre:
+1. O código já está no repositório `Rubensscorado/DW2026`, dentro de `Rubens_Corado/Projeto_Final/` (os `.gitignore` ignoram `node_modules`).
+2. **API (json-server):** no Vercel, *Add New → Project*, escolha o repositório e em **Root Directory** selecione `Rubens_Corado/Projeto_Final/api-mock`. Clique em *Deploy*. Teste abrindo `https://SEU-PROJETO.vercel.app/menu`.
+3. **Front-end:** crie outro projeto no Vercel com o mesmo repositório e **Root Directory** `Rubens_Corado/Projeto_Final/sakura-sushi`. O Vercel detecta o Vue CLI (build `npm run build`, saída `dist`). Antes do deploy, em **Environment Variables**, cadastre:
    - `VUE_APP_API_BASE_URL` = URL da API do passo 2, **sem barra no final**.
    (Ou edite o arquivo `sakura-sushi/.env.production`.)
-4. **Backend próprio (opcional):** crie um terceiro projeto com **Root Directory** `Rubens Corado/Projeto Final/backend` e use a URL dele no `VUE_APP_API_BASE_URL`. No Vercel os dados ficam em `/tmp`, que também é temporário. Para guardar os pedidos de forma permanente, publique o backend num serviço com disco (ex.: Render com *persistent disk*) ou troque o `repositorio.js` por um banco de dados.
+4. **Backend próprio (opcional):** crie um terceiro projeto com **Root Directory** `Rubens_Corado/Projeto_Final/backend` e use a URL dele no `VUE_APP_API_BASE_URL`. No Vercel os dados ficam em `/tmp`, que também é temporário. Para guardar os pedidos de forma permanente, publique o backend num serviço com disco (ex.: Render com *persistent disk*) ou troque o `repositorio.js` por um banco de dados.
 5. Volte aqui e **atualize os links da tabela no topo**.
 
 ---
